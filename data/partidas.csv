@@ -1,0 +1,133 @@
+partida_id,rodada,mandante,visitante,estilo_mandante,estilo_visitante,posse_mandante,posse_visitante,passes_mandante,passes_visitante,precisao_passe_mandante,precisao_passe_visitante,chutes_mandante,chutes_visitante,chutes_alvo_mandante,chutes_alvo_visitante,faltas_mandante,faltas_visitante,escanteios_mandante,escanteios_visitante,cartoes_amarelos_mandante,cartoes_amarelos_visitante,cartoes_vermelhos_mandante,cartoes_vermelhos_visitante,gols_mandante,gols_visitante,resultado
+1,1,Atletico Rio,Santos Praia,pressing_alto,posse_de_bola,47.9,52.1,429,613,78.6,86.8,19,13,9,5,13,17,7,5,1,2,0,1,4,1,vitoria_mandante
+2,1,Internacional Verde,Fluminense Azul,posse_de_bola,posse_de_bola,52.2,47.8,553,601,83.6,87.3,12,15,7,7,15,9,6,4,3,2,0,0,5,2,vitoria_mandante
+3,1,Sport Nordeste,Corinthia United,contra_ataque,pressing_alto,42.5,57.5,374,415,77.0,83.8,6,12,3,6,10,12,6,3,2,1,0,0,0,2,vitoria_visitante
+4,1,Gremio Norte,Flamante FC,pressing_alto,pressing_alto,49.3,50.7,426,382,75.3,80.6,9,18,4,4,10,14,6,5,4,2,0,0,2,1,vitoria_mandante
+5,1,Palmeiras Sul,Cruzeiro Minas,contra_ataque,contra_ataque,48.7,51.3,349,331,84.8,70.6,13,7,6,6,17,16,3,9,2,4,0,0,2,2,empate
+6,1,Vasco da Serra,Botafogo Estrela,pressing_alto,contra_ataque,45.4,54.6,346,307,80.1,82.2,15,7,11,7,13,14,7,5,2,2,0,1,8,2,vitoria_mandante
+7,2,Atletico Rio,Santos Praia,pressing_alto,posse_de_bola,44.9,55.1,503,599,77.6,78.8,11,14,8,4,12,9,5,3,1,3,0,0,3,2,vitoria_mandante
+8,2,Corinthia United,Sport Nordeste,pressing_alto,contra_ataque,54.4,45.6,419,314,83.0,67.3,16,10,5,3,13,11,5,3,6,3,0,0,2,0,vitoria_mandante
+9,2,Vasco da Serra,Botafogo Estrela,pressing_alto,contra_ataque,53.9,46.1,447,329,88.9,79.2,11,8,7,6,15,16,6,5,1,3,0,1,1,1,empate
+10,2,Flamante FC,Fluminense Azul,pressing_alto,posse_de_bola,47.0,53.0,392,648,77.6,76.7,20,13,8,6,14,14,2,4,7,2,0,0,2,2,empate
+11,2,Gremio Norte,Palmeiras Sul,pressing_alto,contra_ataque,59.7,40.3,517,371,86.7,77.0,17,14,10,7,14,18,7,6,2,3,0,0,5,1,vitoria_mandante
+12,2,Cruzeiro Minas,Internacional Verde,contra_ataque,posse_de_bola,41.7,58.3,364,582,66.5,90.4,11,12,5,8,14,16,8,5,2,2,0,0,1,3,vitoria_visitante
+13,3,Palmeiras Sul,Santos Praia,contra_ataque,posse_de_bola,48.9,51.1,374,485,80.8,80.6,17,12,5,7,7,15,8,6,1,0,0,0,3,3,empate
+14,3,Botafogo Estrela,Flamante FC,contra_ataque,pressing_alto,44.0,56.0,361,330,74.5,76.8,9,9,5,2,15,11,4,6,1,4,1,0,0,0,empate
+15,3,Atletico Rio,Sport Nordeste,pressing_alto,contra_ataque,56.7,43.3,435,335,78.7,68.8,13,13,4,4,10,11,4,3,3,4,0,0,1,3,vitoria_visitante
+16,3,Fluminense Azul,Vasco da Serra,posse_de_bola,pressing_alto,58.6,41.4,581,326,94.8,77.5,20,13,6,6,13,19,7,7,3,4,0,0,4,4,empate
+17,3,Corinthia United,Gremio Norte,pressing_alto,pressing_alto,46.8,53.2,391,338,83.7,80.7,12,7,8,4,16,17,6,7,1,1,0,0,6,1,vitoria_mandante
+18,3,Cruzeiro Minas,Internacional Verde,contra_ataque,posse_de_bola,45.4,54.6,354,647,81.3,87.5,8,15,7,9,18,12,3,3,2,1,0,0,2,1,vitoria_mandante
+19,4,Internacional Verde,Fluminense Azul,posse_de_bola,posse_de_bola,51.0,49.0,572,507,83.0,86.7,16,15,7,6,14,11,6,7,6,1,0,0,3,1,vitoria_mandante
+20,4,Botafogo Estrela,Gremio Norte,contra_ataque,pressing_alto,50.0,50.0,282,388,84.7,82.9,14,21,4,5,14,14,0,9,3,2,0,1,4,2,vitoria_mandante
+21,4,Santos Praia,Atletico Rio,posse_de_bola,pressing_alto,56.7,43.3,522,452,89.2,78.8,16,10,7,8,8,14,6,4,0,2,0,0,1,3,vitoria_visitante
+22,4,Palmeiras Sul,Corinthia United,contra_ataque,pressing_alto,42.2,57.8,404,465,90.7,90.2,9,16,1,6,12,13,4,6,2,5,0,0,0,0,empate
+23,4,Vasco da Serra,Sport Nordeste,pressing_alto,contra_ataque,61.5,38.5,446,275,78.5,80.4,16,8,9,0,12,15,2,6,2,1,0,0,2,0,vitoria_mandante
+24,4,Flamante FC,Cruzeiro Minas,pressing_alto,contra_ataque,56.9,43.1,422,323,85.3,79.6,18,9,10,7,11,6,4,3,1,0,0,0,1,1,empate
+25,5,Santos Praia,Vasco da Serra,posse_de_bola,pressing_alto,55.6,44.4,559,486,89.8,72.9,11,9,6,5,12,17,3,6,2,1,0,0,1,0,vitoria_mandante
+26,5,Cruzeiro Minas,Gremio Norte,contra_ataque,pressing_alto,44.8,55.2,351,477,78.8,89.2,12,17,7,6,8,10,1,5,2,4,0,0,3,1,vitoria_mandante
+27,5,Flamante FC,Corinthia United,pressing_alto,pressing_alto,55.3,44.7,447,450,74.9,82.2,15,10,6,7,9,13,8,9,4,1,0,0,3,0,vitoria_mandante
+28,5,Palmeiras Sul,Sport Nordeste,contra_ataque,contra_ataque,44.9,55.1,360,391,80.0,83.5,5,10,5,3,16,12,7,5,3,0,0,0,2,1,vitoria_mandante
+29,5,Atletico Rio,Fluminense Azul,pressing_alto,posse_de_bola,46.0,54.0,444,654,77.4,82.5,13,13,10,4,10,10,1,4,4,2,0,0,4,2,vitoria_mandante
+30,5,Botafogo Estrela,Internacional Verde,contra_ataque,posse_de_bola,43.0,57.0,326,501,75.6,81.2,13,14,5,6,14,11,5,7,1,1,0,0,1,3,vitoria_visitante
+31,6,Corinthia United,Botafogo Estrela,pressing_alto,contra_ataque,51.7,48.3,371,382,77.6,74.6,16,7,9,6,12,8,0,6,3,2,0,0,2,2,empate
+32,6,Internacional Verde,Santos Praia,posse_de_bola,posse_de_bola,53.4,46.6,593,567,84.5,84.7,17,14,8,10,17,12,6,6,1,1,0,0,4,1,vitoria_mandante
+33,6,Cruzeiro Minas,Fluminense Azul,contra_ataque,posse_de_bola,43.6,56.4,375,341,79.1,80.1,13,15,6,7,17,10,6,4,1,4,0,0,3,2,vitoria_mandante
+34,6,Vasco da Serra,Palmeiras Sul,pressing_alto,contra_ataque,61.8,38.2,432,349,80.9,81.7,15,11,7,6,15,9,3,6,4,4,0,0,3,3,empate
+35,6,Atletico Rio,Gremio Norte,pressing_alto,pressing_alto,45.8,54.2,394,405,80.3,75.4,18,11,7,5,14,13,6,4,2,1,0,0,3,2,vitoria_mandante
+36,6,Flamante FC,Sport Nordeste,pressing_alto,contra_ataque,52.3,47.7,482,344,86.8,74.2,16,7,6,4,14,15,4,3,5,5,0,0,2,1,vitoria_mandante
+37,7,Vasco da Serra,Cruzeiro Minas,pressing_alto,contra_ataque,43.7,56.3,453,317,87.8,85.2,15,11,7,5,10,14,5,5,2,2,0,0,1,1,empate
+38,7,Sport Nordeste,Botafogo Estrela,contra_ataque,contra_ataque,50.8,49.2,347,296,74.7,81.5,14,6,8,3,14,17,7,7,2,4,1,0,1,1,empate
+39,7,Atletico Rio,Corinthia United,pressing_alto,pressing_alto,54.1,45.9,430,417,79.0,79.3,14,21,7,7,12,17,9,5,1,4,0,0,2,0,vitoria_mandante
+40,7,Flamante FC,Santos Praia,pressing_alto,posse_de_bola,46.1,53.9,481,545,86.1,81.0,16,11,9,4,14,20,4,9,5,0,0,1,3,3,empate
+41,7,Palmeiras Sul,Fluminense Azul,contra_ataque,posse_de_bola,39.5,60.5,357,620,71.4,86.0,13,16,3,10,15,19,5,3,3,2,0,0,1,2,vitoria_visitante
+42,7,Internacional Verde,Gremio Norte,posse_de_bola,pressing_alto,57.9,42.1,507,318,95.0,77.2,15,20,8,7,12,17,5,6,1,1,0,0,4,4,empate
+43,8,Fluminense Azul,Cruzeiro Minas,posse_de_bola,contra_ataque,61.0,39.0,528,311,91.2,74.9,14,12,5,5,8,18,5,4,2,2,0,0,4,1,vitoria_mandante
+44,8,Vasco da Serra,Sport Nordeste,pressing_alto,contra_ataque,65.3,34.7,411,259,83.5,82.0,13,10,7,6,11,9,8,5,1,2,0,0,6,2,vitoria_mandante
+45,8,Botafogo Estrela,Flamante FC,contra_ataque,pressing_alto,38.9,61.1,365,450,81.8,84.3,9,22,0,7,10,14,7,2,2,1,0,0,0,1,vitoria_visitante
+46,8,Gremio Norte,Atletico Rio,pressing_alto,pressing_alto,45.7,54.3,445,419,75.6,78.8,15,17,8,8,7,11,3,3,4,1,0,0,2,2,empate
+47,8,Palmeiras Sul,Internacional Verde,contra_ataque,posse_de_bola,41.9,58.1,417,537,80.3,88.5,9,11,4,9,12,17,4,7,1,4,0,0,4,2,vitoria_mandante
+48,8,Corinthia United,Santos Praia,pressing_alto,posse_de_bola,45.8,54.2,435,672,87.0,89.4,11,13,8,7,10,9,4,7,1,0,0,0,0,1,vitoria_visitante
+49,9,Sport Nordeste,Santos Praia,contra_ataque,posse_de_bola,36.6,63.4,390,505,84.8,90.3,7,17,7,7,16,15,7,4,3,1,0,0,4,2,vitoria_mandante
+50,9,Palmeiras Sul,Botafogo Estrela,contra_ataque,contra_ataque,45.8,54.2,398,324,77.3,85.3,11,10,10,10,18,13,4,9,1,4,0,0,3,2,vitoria_mandante
+51,9,Cruzeiro Minas,Internacional Verde,contra_ataque,posse_de_bola,41.7,58.3,250,580,77.0,90.1,10,12,9,8,9,9,4,6,1,1,0,0,2,4,vitoria_visitante
+52,9,Vasco da Serra,Flamante FC,pressing_alto,pressing_alto,46.7,53.3,399,475,87.3,74.0,16,8,7,7,14,11,1,8,2,7,0,0,0,2,vitoria_visitante
+53,9,Fluminense Azul,Atletico Rio,posse_de_bola,pressing_alto,50.7,49.3,619,418,82.3,74.9,20,12,4,8,15,14,2,2,4,0,0,0,3,2,vitoria_mandante
+54,9,Corinthia United,Gremio Norte,pressing_alto,pressing_alto,48.7,51.3,437,419,78.7,83.4,10,15,5,4,11,9,3,5,1,2,0,0,2,1,vitoria_mandante
+55,10,Internacional Verde,Atletico Rio,posse_de_bola,pressing_alto,51.1,48.9,579,455,88.0,82.8,19,14,4,6,13,14,7,4,1,1,0,0,1,2,vitoria_visitante
+56,10,Santos Praia,Palmeiras Sul,posse_de_bola,contra_ataque,63.1,36.9,563,307,90.0,78.7,18,10,6,6,16,16,0,1,1,5,0,0,1,2,vitoria_visitante
+57,10,Sport Nordeste,Corinthia United,contra_ataque,pressing_alto,39.0,61.0,312,375,75.5,81.6,14,22,6,9,12,11,5,5,3,3,0,0,3,3,empate
+58,10,Botafogo Estrela,Flamante FC,contra_ataque,pressing_alto,38.4,61.6,299,403,75.3,75.7,14,9,4,6,15,9,4,6,0,2,0,1,4,1,vitoria_mandante
+59,10,Cruzeiro Minas,Fluminense Azul,contra_ataque,posse_de_bola,40.2,59.8,381,476,77.2,84.3,8,20,0,8,15,13,5,3,4,5,0,0,0,2,vitoria_visitante
+60,10,Vasco da Serra,Gremio Norte,pressing_alto,pressing_alto,48.9,51.1,436,475,80.4,78.9,21,13,8,6,9,11,6,7,1,4,0,0,2,1,vitoria_mandante
+61,11,Fluminense Azul,Internacional Verde,posse_de_bola,posse_de_bola,53.7,46.3,662,501,91.5,89.8,15,18,3,8,14,8,3,6,1,1,0,1,3,1,vitoria_mandante
+62,11,Palmeiras Sul,Gremio Norte,contra_ataque,pressing_alto,41.3,58.7,322,332,77.8,74.1,11,16,4,7,12,14,5,4,2,6,0,0,2,5,vitoria_visitante
+63,11,Santos Praia,Corinthia United,posse_de_bola,pressing_alto,59.6,40.4,595,364,87.4,73.8,15,15,5,5,17,12,3,6,1,1,0,0,0,0,empate
+64,11,Sport Nordeste,Atletico Rio,contra_ataque,pressing_alto,42.7,57.3,333,438,83.2,81.2,11,18,2,6,15,14,3,7,0,5,0,0,1,0,vitoria_mandante
+65,11,Botafogo Estrela,Flamante FC,contra_ataque,pressing_alto,53.2,46.8,322,322,78.5,80.9,4,13,4,4,10,14,5,4,2,4,0,0,1,5,vitoria_visitante
+66,11,Vasco da Serra,Cruzeiro Minas,pressing_alto,contra_ataque,50.1,49.9,490,385,69.8,77.7,13,6,9,4,12,10,2,7,0,1,0,0,5,0,vitoria_mandante
+67,12,Fluminense Azul,Corinthia United,posse_de_bola,pressing_alto,51.2,48.8,505,398,83.5,80.9,20,14,6,6,14,14,1,5,5,1,0,0,2,1,vitoria_mandante
+68,12,Vasco da Serra,Botafogo Estrela,pressing_alto,contra_ataque,56.0,44.0,335,309,82.9,74.0,21,6,8,6,14,15,4,5,2,3,1,0,2,2,empate
+69,12,Palmeiras Sul,Cruzeiro Minas,contra_ataque,contra_ataque,41.2,58.8,385,346,77.5,77.9,7,8,7,6,15,14,2,5,2,3,1,0,2,2,empate
+70,12,Sport Nordeste,Gremio Norte,contra_ataque,pressing_alto,42.4,57.6,324,392,78.6,76.5,12,11,4,8,16,14,3,5,1,1,0,0,0,2,vitoria_visitante
+71,12,Internacional Verde,Atletico Rio,posse_de_bola,pressing_alto,55.7,44.3,530,478,79.8,81.9,12,17,4,7,9,12,8,2,1,1,0,1,1,1,empate
+72,12,Santos Praia,Flamante FC,posse_de_bola,pressing_alto,46.8,53.2,505,461,88.6,82.5,15,18,4,7,13,15,7,7,3,1,0,0,1,1,empate
+73,13,Palmeiras Sul,Botafogo Estrela,contra_ataque,contra_ataque,50.8,49.2,330,428,78.3,75.4,10,11,5,7,15,13,6,10,2,3,0,0,2,2,empate
+74,13,Cruzeiro Minas,Vasco da Serra,contra_ataque,pressing_alto,46.1,53.9,311,460,74.5,83.3,7,12,7,8,12,11,5,4,2,0,0,0,4,0,vitoria_mandante
+75,13,Corinthia United,Gremio Norte,pressing_alto,pressing_alto,45.4,54.6,393,536,79.5,82.9,12,8,5,5,12,8,3,5,3,1,1,0,2,1,vitoria_mandante
+76,13,Santos Praia,Sport Nordeste,posse_de_bola,contra_ataque,57.2,42.8,449,364,86.3,75.8,14,12,6,7,11,17,4,9,4,1,0,0,4,3,vitoria_mandante
+77,13,Atletico Rio,Flamante FC,pressing_alto,pressing_alto,50.7,49.3,459,385,90.7,80.8,16,20,8,5,10,9,2,7,2,1,0,0,0,0,empate
+78,13,Fluminense Azul,Internacional Verde,posse_de_bola,posse_de_bola,54.9,45.1,498,568,86.7,86.2,16,15,1,8,16,15,3,5,3,2,0,0,0,0,empate
+79,14,Vasco da Serra,Fluminense Azul,pressing_alto,posse_de_bola,43.6,56.4,485,632,83.1,85.3,17,17,8,8,15,21,10,3,1,0,0,1,0,2,vitoria_visitante
+80,14,Internacional Verde,Sport Nordeste,posse_de_bola,contra_ataque,58.7,41.3,530,360,94.7,79.8,14,9,9,6,14,20,7,4,0,2,0,0,1,2,vitoria_visitante
+81,14,Cruzeiro Minas,Corinthia United,contra_ataque,pressing_alto,46.0,54.0,304,504,70.2,81.2,11,7,5,7,12,15,5,3,1,1,0,0,5,1,vitoria_mandante
+82,14,Santos Praia,Palmeiras Sul,posse_de_bola,contra_ataque,59.9,40.1,633,305,93.3,81.9,19,7,4,5,12,13,6,8,1,2,0,0,4,1,vitoria_mandante
+83,14,Botafogo Estrela,Flamante FC,contra_ataque,pressing_alto,47.5,52.5,276,408,81.3,81.3,13,12,5,8,7,12,6,7,1,4,0,0,1,2,vitoria_visitante
+84,14,Atletico Rio,Gremio Norte,pressing_alto,pressing_alto,54.0,46.0,345,487,76.2,90.4,19,13,10,7,11,18,4,2,4,2,1,0,4,0,vitoria_mandante
+85,15,Fluminense Azul,Atletico Rio,posse_de_bola,pressing_alto,59.1,40.9,533,367,90.1,76.7,16,14,5,5,12,11,6,3,4,1,0,0,2,4,vitoria_visitante
+86,15,Vasco da Serra,Internacional Verde,pressing_alto,posse_de_bola,46.6,53.4,468,611,80.9,92.5,22,14,5,8,14,11,5,7,0,2,0,0,3,1,vitoria_mandante
+87,15,Santos Praia,Flamante FC,posse_de_bola,pressing_alto,54.3,45.7,633,470,90.7,82.5,19,13,7,7,16,17,4,6,0,3,0,0,0,1,vitoria_visitante
+88,15,Botafogo Estrela,Palmeiras Sul,contra_ataque,contra_ataque,54.7,45.3,337,275,76.1,81.1,13,12,4,6,16,14,6,4,3,2,0,0,1,2,vitoria_visitante
+89,15,Sport Nordeste,Gremio Norte,contra_ataque,pressing_alto,43.1,56.9,257,340,79.9,83.9,9,24,1,8,16,17,8,5,6,3,0,0,1,4,vitoria_visitante
+90,15,Cruzeiro Minas,Corinthia United,contra_ataque,pressing_alto,43.0,57.0,396,403,79.5,87.6,12,15,3,7,19,17,6,3,4,2,0,0,2,2,empate
+91,16,Cruzeiro Minas,Corinthia United,contra_ataque,pressing_alto,46.2,53.8,394,419,85.3,84.7,8,13,5,8,13,13,3,3,4,3,0,0,3,1,vitoria_mandante
+92,16,Flamante FC,Fluminense Azul,pressing_alto,posse_de_bola,44.8,55.2,429,567,79.7,85.4,16,13,5,6,12,11,6,6,2,1,0,0,1,2,vitoria_visitante
+93,16,Internacional Verde,Vasco da Serra,posse_de_bola,pressing_alto,61.2,38.8,634,366,86.1,77.9,17,15,5,6,9,17,5,7,1,4,0,0,0,5,vitoria_visitante
+94,16,Santos Praia,Palmeiras Sul,posse_de_bola,contra_ataque,61.1,38.9,557,347,89.8,84.4,14,5,4,5,13,11,5,4,1,3,0,0,4,3,vitoria_mandante
+95,16,Botafogo Estrela,Gremio Norte,contra_ataque,pressing_alto,46.3,53.7,366,450,73.8,80.4,5,9,5,7,16,16,7,3,1,3,0,0,3,2,vitoria_mandante
+96,16,Atletico Rio,Sport Nordeste,pressing_alto,contra_ataque,55.4,44.6,468,300,85.9,85.5,17,8,7,6,13,16,4,6,1,2,0,0,5,2,vitoria_mandante
+97,17,Internacional Verde,Atletico Rio,posse_de_bola,pressing_alto,51.4,48.6,567,403,93.9,76.2,8,18,7,9,9,16,4,2,1,0,0,0,1,2,vitoria_visitante
+98,17,Corinthia United,Cruzeiro Minas,pressing_alto,contra_ataque,48.6,51.4,555,333,78.3,83.5,19,12,9,6,10,11,6,3,2,1,0,0,2,1,vitoria_mandante
+99,17,Flamante FC,Vasco da Serra,pressing_alto,pressing_alto,45.9,54.1,509,506,81.8,82.3,16,17,6,3,10,11,2,3,3,1,0,0,2,0,vitoria_mandante
+100,17,Palmeiras Sul,Santos Praia,contra_ataque,posse_de_bola,41.8,58.2,376,554,81.8,84.3,13,12,5,4,14,16,6,5,2,2,0,0,1,1,empate
+101,17,Sport Nordeste,Botafogo Estrela,contra_ataque,contra_ataque,48.3,51.7,341,299,72.0,82.6,12,8,4,5,19,9,5,4,2,3,0,0,1,1,empate
+102,17,Fluminense Azul,Gremio Norte,posse_de_bola,pressing_alto,56.2,43.8,515,415,76.0,81.5,9,16,9,10,12,14,3,6,0,1,0,0,3,2,vitoria_mandante
+103,18,Botafogo Estrela,Cruzeiro Minas,contra_ataque,contra_ataque,55.7,44.3,313,432,88.2,77.6,10,15,7,5,13,14,5,2,5,2,0,0,2,0,vitoria_mandante
+104,18,Fluminense Azul,Vasco da Serra,posse_de_bola,pressing_alto,51.6,48.4,703,528,85.1,75.8,12,14,4,6,20,7,7,7,0,1,0,0,3,0,vitoria_mandante
+105,18,Palmeiras Sul,Atletico Rio,contra_ataque,pressing_alto,43.7,56.3,382,467,79.9,76.6,4,12,3,8,18,13,6,6,0,2,0,0,1,3,vitoria_visitante
+106,18,Sport Nordeste,Gremio Norte,contra_ataque,pressing_alto,45.7,54.3,320,426,79.0,80.2,9,10,6,6,15,12,7,4,1,0,0,0,2,2,empate
+107,18,Santos Praia,Flamante FC,posse_de_bola,pressing_alto,58.8,41.2,685,482,83.6,80.1,17,11,6,7,8,11,7,4,2,3,0,0,2,1,vitoria_mandante
+108,18,Corinthia United,Internacional Verde,pressing_alto,posse_de_bola,40.8,59.2,496,568,79.4,81.8,23,12,8,6,10,17,4,8,2,2,0,0,0,3,vitoria_visitante
+109,19,Botafogo Estrela,Gremio Norte,contra_ataque,pressing_alto,40.5,59.5,355,457,81.3,89.9,8,14,5,13,11,12,4,6,0,1,0,0,2,4,vitoria_visitante
+110,19,Fluminense Azul,Corinthia United,posse_de_bola,pressing_alto,50.6,49.4,720,386,85.9,79.5,10,11,5,5,13,16,6,6,1,5,0,0,0,1,vitoria_visitante
+111,19,Internacional Verde,Flamante FC,posse_de_bola,pressing_alto,51.5,48.5,594,371,89.8,81.5,10,19,4,4,11,12,4,7,1,4,0,0,1,0,vitoria_mandante
+112,19,Vasco da Serra,Atletico Rio,pressing_alto,pressing_alto,48.9,51.1,403,434,82.2,75.4,15,8,8,8,10,11,7,3,3,3,0,0,0,1,vitoria_visitante
+113,19,Sport Nordeste,Cruzeiro Minas,contra_ataque,contra_ataque,51.7,48.3,321,350,80.7,80.4,13,11,6,3,16,9,3,7,0,3,0,0,1,0,vitoria_mandante
+114,19,Santos Praia,Palmeiras Sul,posse_de_bola,contra_ataque,62.7,37.3,507,307,85.7,83.4,14,9,4,5,14,12,8,1,2,0,0,0,1,1,empate
+115,20,Fluminense Azul,Internacional Verde,posse_de_bola,posse_de_bola,51.5,48.5,536,556,82.9,85.2,13,14,7,7,12,19,6,7,0,4,0,0,3,0,vitoria_mandante
+116,20,Palmeiras Sul,Vasco da Serra,contra_ataque,pressing_alto,47.8,52.2,375,459,77.2,82.3,8,12,7,6,15,13,2,5,2,0,0,0,1,0,vitoria_mandante
+117,20,Sport Nordeste,Corinthia United,contra_ataque,pressing_alto,45.5,54.5,297,384,69.9,82.3,9,17,7,9,18,11,7,4,2,2,0,0,2,2,empate
+118,20,Gremio Norte,Atletico Rio,pressing_alto,pressing_alto,49.6,50.4,366,416,82.1,78.1,14,14,8,7,13,14,4,9,3,1,1,0,4,3,vitoria_mandante
+119,20,Botafogo Estrela,Cruzeiro Minas,contra_ataque,contra_ataque,52.8,47.2,304,407,76.7,80.5,4,10,4,1,14,7,7,5,4,5,0,0,0,0,empate
+120,20,Flamante FC,Santos Praia,pressing_alto,posse_de_bola,49.0,51.0,381,543,93.3,94.7,17,20,8,6,15,13,9,4,6,0,0,0,2,0,vitoria_mandante
+121,21,Flamante FC,Botafogo Estrela,pressing_alto,contra_ataque,49.8,50.2,469,377,82.4,70.3,9,9,4,7,9,15,6,2,1,4,0,0,2,3,vitoria_visitante
+122,21,Sport Nordeste,Internacional Verde,contra_ataque,posse_de_bola,40.8,59.2,331,545,71.9,92.3,7,16,4,4,14,13,8,8,2,3,0,0,0,0,empate
+123,21,Fluminense Azul,Corinthia United,posse_de_bola,pressing_alto,61.4,38.6,581,384,85.8,88.3,15,17,6,4,13,8,6,5,1,3,0,0,3,2,vitoria_mandante
+124,21,Atletico Rio,Vasco da Serra,pressing_alto,pressing_alto,55.2,44.8,450,476,80.9,81.0,12,14,10,8,16,15,3,3,2,0,0,0,2,2,empate
+125,21,Gremio Norte,Cruzeiro Minas,pressing_alto,contra_ataque,53.9,46.1,473,422,84.9,78.4,18,10,8,6,13,19,4,3,3,1,0,0,3,0,vitoria_mandante
+126,21,Palmeiras Sul,Santos Praia,contra_ataque,posse_de_bola,44.9,55.1,323,607,75.1,86.8,5,16,5,4,16,11,10,4,3,2,0,0,1,0,vitoria_mandante
+127,22,Santos Praia,Cruzeiro Minas,posse_de_bola,contra_ataque,57.4,42.6,504,286,91.9,70.2,16,15,7,5,17,11,4,4,3,2,0,0,3,0,vitoria_mandante
+128,22,Internacional Verde,Palmeiras Sul,posse_de_bola,contra_ataque,60.0,40.0,581,277,86.1,78.0,20,7,4,2,13,13,5,6,1,3,0,0,1,1,empate
+129,22,Botafogo Estrela,Corinthia United,contra_ataque,pressing_alto,50.3,49.7,362,364,78.7,87.1,9,12,3,6,14,13,3,3,3,2,0,0,0,1,vitoria_visitante
+130,22,Sport Nordeste,Atletico Rio,contra_ataque,pressing_alto,47.8,52.2,364,468,77.3,83.8,9,17,6,8,15,13,5,6,0,2,0,0,0,2,vitoria_visitante
+131,22,Flamante FC,Fluminense Azul,pressing_alto,posse_de_bola,46.0,54.0,465,457,93.4,89.5,14,22,7,5,12,8,4,7,2,2,0,0,3,3,empate
+132,22,Vasco da Serra,Gremio Norte,pressing_alto,pressing_alto,49.0,51.0,341,408,80.2,76.6,18,17,8,8,15,16,5,3,2,2,0,0,2,0,vitoria_mandante

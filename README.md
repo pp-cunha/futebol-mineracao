@@ -56,3 +56,13 @@ futebol-mineracao/
 O conjunto de dados é **simulado** (faixas estatísticas plausíveis para
 fins didáticos), conforme permitido pelo enunciado do trabalho, e serve
 apenas para demonstração das técnicas de mineração de dados.
+
+## Verificação
+
+Com as dependências instaladas, execute `python -m unittest discover -s tests -v`. Os testes geram dados em um diretório temporário e verificam partidas, placares e normalização.
+
+O pipeline completo grava arquivos em `data/` e `resultados/` e pode substituir saídas existentes com os mesmos nomes. Preserve resultados importantes antes de executá-lo.
+
+## Limite da avaliação supervisionada
+
+A classificação é retrospectiva e usa dados simulados. Na implementação atual, a normalização é ajustada antes da divisão em treino e teste, e os dois registros de uma mesma partida podem cair em conjuntos diferentes. As métricas podem ser otimistas e não devem ser interpretadas como previsão independente de partidas futuras. Para uma avaliação independente, separe por partida antes de ajustar o pré-processamento e o modelo.
